@@ -78,4 +78,4 @@ Analyze-Phishing-Email-Sample/
 
 ## Report
 
-See the full write-up in Phishing Analysis Report/ Report.md.
+See the full write-up in Phishing Analysis See the full write-up in [Report.md](Phishing%20Analysis%20Report/Report.md)..
