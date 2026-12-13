@@ -76,6 +76,6 @@ Analyze-Phishing-Email-Sample/
 - This is a synthetic sample, so no real delivery evidence exists.
 - The analyzed header had no SPF, DKIM, or DMARC lines, so no results were shown for them.
 
-## Report
+## Conclusion
 
-See the full write-up in Phishing Analysis See the full write-up in [Report.md](Phishing%20Analysis%20Report/Report.md)..
+The email claims to be from Microsoft, but the header analysis shows it did not come from Microsoft. It uses a lookalike sender domain, sends replies to a different address, and was sent from an unrelated server that the tool flagged in its Blacklist column. Combined with the urgent wording in the subject line, these signs show the email is very likely a **phishing attempt**.
